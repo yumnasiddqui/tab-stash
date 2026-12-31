@@ -1,0 +1,34 @@
+:root { --bg: #1e1814; --text: #f3e9dc; --accent: #d4a373; }
+
+body { width: 320px; padding: 16px; background: var(--bg); color: var(--text); font: 13px "Space Mono", monospace; }
+h1 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 20px; }
+svg { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+input, button { font: inherit; }
+#courseName { width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 8px; background: transparent; color: var(--text); border: 1px solid var(--accent); }
+
+/* scroll areas, so the button and stashes stay visible */
+#tabPicker { max-height: 220px; overflow-y: auto; }
+#list { max-height: 100px; overflow-y: auto; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: #5a4838; border-radius: 3px; }
+
+/* tab rows */
+label { display: flex; align-items: center; gap: 8px; padding: 6px; cursor: pointer; }
+label:hover { background: #ffffff12; }
+label img { width: 16px; height: 16px; }
+label span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* custom checkboxes */
+input[type="checkbox"] { appearance: none; flex-shrink: 0; width: 14px; height: 14px; margin: 0; border: 1px solid var(--accent); cursor: pointer; }
+input[type="checkbox"]:checked { background: var(--accent); box-shadow: inset 0 0 0 3px var(--bg); }
+
+button { padding: 8px; background: transparent; color: var(--text); border: 1px solid #4a3b32; cursor: pointer; }
+button:hover { border-color: var(--accent); }
+#saveBtn { width: 100%; margin-top: 10px; background: var(--accent); color: var(--bg); border: none; font-weight: 700; }
+#saveBtn:disabled { background: #2e241f; color: #a8927d; cursor: default; }
+label img.fallback { opacity: 0.7; }
+#list div { display: flex; gap: 6px; margin-top: 6px; }
+#list div button:first-child { flex: 1; text-align: left; }
+.title b { color: var(--accent); }
+.title i { font-style: normal; color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
