@@ -26,8 +26,8 @@ Done with a course? Hit the × and it's gone.
 
 ## The look
 
-I wanted it to feel cozy. It's espresso brown with caramel accents and a monospace font.
+Made to clear clutter, not add to it: a black and white, terminal-inspired design where your tabs stand out.
 
 ## Made by
 
-Yusra Siddiqui
+Yumna Siddiqui
