@@ -6,7 +6,7 @@ I saved everything and then couldn't find the one tab I needed. Even when I foun
 
 So I built TabStash. You pick some open tabs, give the group a name and save it. I use names like my courses so each one has its own place. When it's time to study, the whole set comes back in a new window.
 
-![The TabStash popup](screenshot.png)
+![TabStash demo](demo.gif)
 
 ## What it does
 
